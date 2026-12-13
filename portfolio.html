@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MIKHAIL Portfolio</title>
 <!-- GOOGLE FONTS -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -16,12 +17,27 @@
         <div class="left-bar">MIKHAIL<span>DevIt</span></div>
         <div class="right-bar">
             <div class="links-div">
-            <a href="#home">HOME</a>
-            <a href="#projects">PROJECTS</a>
-            <a href="#contact">CONTACT</a>
+            <a id="homepage" href="#homepage">HOME</a>
+            <a id="projects" href="#projects">PROJECTS</a>
+            <a id="footer" href="#footer">CONTACT</a>
             <button class="contact-btn"><a href="https://wa.me/2347045350294?text=Hi%20Mikhail,%20I%20saw%20your%20portfolio" target="_blank">Let's Talk</a></button>
-            <div></div>
+            <a onclick="showMenu()" href="#" class="menu-btn" id="menuBtn">
+              <span class="material-symbols-outlined">MENU</span>
+            </a>
         </div>
+    </nav>
+    <nav>
+        <ul class="menu-bar" id="menuBar">
+            <li>
+              <a onclick="hideMenu(); return false;" href="#" style="text-align: right;">
+                 <span class="material-symbols-outlined">CLOSE</span>
+              </a>
+            </li>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="https://wa.me/2347045350294?text=Hi%20Mikhail,%20I%20saw%20your%20portfolio" target="_blank">Let's Talk</a></li>
+        </ul>
     </nav>
      <main>
         <!-- HOME SECTION -->
@@ -32,8 +48,8 @@
                     <h1 class="h1">HI, I'M MIKHAIL.</h1>
                     <span>A Young Web Developer, turning intuitive ideas into unique <br> creativity and building with meticulous precision!</span>
                     <div class="hero-btn">
-                        <button class="btn-primary">Explore My Works</button>
-                        <button class="btn-secondary">Let's Work</button>
+                        <a href="https://github.com/mikhail4gh" target="_blank" class="btn-primary">Explore My Works</a>
+                        <a href="https://wa.me/2347045350294?text=Hi%20Mikhail,%20I%20saw%20your%20portfolio" target="_blank" class="btn-secondary">Let's Work</a>
                     </div>
                 </div>
             </div>
@@ -45,7 +61,7 @@
             </div>
         </section>
         <!--PROJECTS SECTION  -->
-        <section class="projects">
+        <section class="projects" id="projects">
             <div class="project-texts">
             <h2> Why Should We Trust You?</h2>
             <p> Here, Check Out My Latest Projects >></p>
@@ -115,6 +131,16 @@
                 <p class="copyright"> &copy; 2026 MikhailDevIt. Designed & Built with utmost accuracies. All rights reserved.</p>
          </footer>
      </main>
-    
+    <script>
+        function showMenu() {
+             let menuBar = document.getElementById('menuBar');
+             menuBar.style.display = 'flex'; 
+       }
+
+       function hideMenu() {
+             let menuBar = document.getElementById('menuBar');
+             menuBar.style.display = 'none'; 
+       }
+    </script>
 </body>
 </html>
